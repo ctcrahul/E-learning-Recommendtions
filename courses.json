@@ -1,0 +1,1522 @@
+[
+  {
+    "id": 1,
+    "name": "C# Masterclass",
+    "subject": "Programming",
+    "difficulty": "Intermediate",
+    "rating": 3.9,
+    "students": 848
+  },
+  {
+    "id": 2,
+    "name": "Go Masterclass",
+    "subject": "Programming",
+    "difficulty": "Advanced",
+    "rating": 4.3,
+    "students": 1881
+  },
+  {
+    "id": 3,
+    "name": "Complete Rust Course",
+    "subject": "Programming",
+    "difficulty": "Beginner",
+    "rating": 3.4,
+    "students": 3363
+  },
+  {
+    "id": 4,
+    "name": "C# Fundamentals",
+    "subject": "Programming",
+    "difficulty": "Beginner",
+    "rating": 4.8,
+    "students": 6780
+  },
+  {
+    "id": 5,
+    "name": "Modern Python Development",
+    "subject": "Programming",
+    "difficulty": "Intermediate",
+    "rating": 4.7,
+    "students": 4582
+  },
+  {
+    "id": 6,
+    "name": "Complete Java Course",
+    "subject": "Programming",
+    "difficulty": "Intermediate",
+    "rating": 4.3,
+    "students": 3381
+  },
+  {
+    "id": 7,
+    "name": "Kotlin Fundamentals",
+    "subject": "Programming",
+    "difficulty": "Intermediate",
+    "rating": 4.1,
+    "students": 3011
+  },
+  {
+    "id": 8,
+    "name": "JavaScript Bootcamp",
+    "subject": "Programming",
+    "difficulty": "Beginner",
+    "rating": 3.9,
+    "students": 6972
+  },
+  {
+    "id": 9,
+    "name": "Advanced Go",
+    "subject": "Programming",
+    "difficulty": "Beginner",
+    "rating": 5.0,
+    "students": 1874
+  },
+  {
+    "id": 10,
+    "name": "Advanced JavaScript",
+    "subject": "Programming",
+    "difficulty": "Intermediate",
+    "rating": 3.9,
+    "students": 2912
+  },
+  {
+    "id": 11,
+    "name": "C# for Beginners",
+    "subject": "Programming",
+    "difficulty": "Advanced",
+    "rating": 4.9,
+    "students": 1030
+  },
+  {
+    "id": 12,
+    "name": "Java Masterclass",
+    "subject": "Programming",
+    "difficulty": "Beginner",
+    "rating": 4.1,
+    "students": 1695
+  },
+  {
+    "id": 13,
+    "name": "Professional Swift",
+    "subject": "Programming",
+    "difficulty": "Intermediate",
+    "rating": 4.5,
+    "students": 2567
+  },
+  {
+    "id": 14,
+    "name": "Professional JavaScript",
+    "subject": "Programming",
+    "difficulty": "Beginner",
+    "rating": 3.6,
+    "students": 7316
+  },
+  {
+    "id": 15,
+    "name": "Go for Beginners",
+    "subject": "Programming",
+    "difficulty": "Beginner",
+    "rating": 4.5,
+    "students": 3379
+  },
+  {
+    "id": 16,
+    "name": "C# Masterclass",
+    "subject": "Programming",
+    "difficulty": "Intermediate",
+    "rating": 4.4,
+    "students": 3445
+  },
+  {
+    "id": 17,
+    "name": "Go Fundamentals",
+    "subject": "Programming",
+    "difficulty": "Beginner",
+    "rating": 3.4,
+    "students": 3611
+  },
+  {
+    "id": 18,
+    "name": "Professional PHP",
+    "subject": "Programming",
+    "difficulty": "Beginner",
+    "rating": 4.6,
+    "students": 5399
+  },
+  {
+    "id": 19,
+    "name": "Complete Python Course",
+    "subject": "Programming",
+    "difficulty": "Intermediate",
+    "rating": 4.5,
+    "students": 4197
+  },
+  {
+    "id": 20,
+    "name": "Modern Java Development",
+    "subject": "Programming",
+    "difficulty": "Intermediate",
+    "rating": 4.2,
+    "students": 605
+  },
+  {
+    "id": 21,
+    "name": "Python Masterclass",
+    "subject": "Programming",
+    "difficulty": "Advanced",
+    "rating": 4.3,
+    "students": 508
+  },
+  {
+    "id": 22,
+    "name": "Modern Kotlin Development",
+    "subject": "Programming",
+    "difficulty": "Beginner",
+    "rating": 5.0,
+    "students": 8486
+  },
+  {
+    "id": 23,
+    "name": "JavaScript Bootcamp",
+    "subject": "Programming",
+    "difficulty": "Beginner",
+    "rating": 4.5,
+    "students": 5477
+  },
+  {
+    "id": 24,
+    "name": "C# Masterclass",
+    "subject": "Programming",
+    "difficulty": "Beginner",
+    "rating": 4.8,
+    "students": 2392
+  },
+  {
+    "id": 25,
+    "name": "Rust Fundamentals",
+    "subject": "Programming",
+    "difficulty": "Beginner",
+    "rating": 5.0,
+    "students": 5310
+  },
+  {
+    "id": 26,
+    "name": "Complete Java Course",
+    "subject": "Programming",
+    "difficulty": "Intermediate",
+    "rating": 3.4,
+    "students": 2403
+  },
+  {
+    "id": 27,
+    "name": "Modern C# Development",
+    "subject": "Programming",
+    "difficulty": "Advanced",
+    "rating": 4.6,
+    "students": 1464
+  },
+  {
+    "id": 28,
+    "name": "Swift Fundamentals",
+    "subject": "Programming",
+    "difficulty": "Intermediate",
+    "rating": 4.2,
+    "students": 1508
+  },
+  {
+    "id": 29,
+    "name": "C# for Beginners",
+    "subject": "Programming",
+    "difficulty": "Intermediate",
+    "rating": 3.7,
+    "students": 3087
+  },
+  {
+    "id": 30,
+    "name": "Professional Ruby",
+    "subject": "Programming",
+    "difficulty": "Intermediate",
+    "rating": 4.2,
+    "students": 3740
+  },
+  {
+    "id": 31,
+    "name": "Statistical TensorFlow Analysis",
+    "subject": "Data Science",
+    "difficulty": "Advanced",
+    "rating": 4.5,
+    "students": 310
+  },
+  {
+    "id": 32,
+    "name": "Big Data with Power BI",
+    "subject": "Data Science",
+    "difficulty": "Beginner",
+    "rating": 4.3,
+    "students": 4688
+  },
+  {
+    "id": 33,
+    "name": "Spark in Data Engineering",
+    "subject": "Data Science",
+    "difficulty": "Intermediate",
+    "rating": 4.7,
+    "students": 4022
+  },
+  {
+    "id": 34,
+    "name": "Practical Excel Applications",
+    "subject": "Data Science",
+    "difficulty": "Advanced",
+    "rating": 3.5,
+    "students": 1551
+  },
+  {
+    "id": 35,
+    "name": "Hadoop Analytics",
+    "subject": "Data Science",
+    "difficulty": "Beginner",
+    "rating": 3.2,
+    "students": 3883
+  },
+  {
+    "id": 36,
+    "name": "Power BI Visualization",
+    "subject": "Data Science",
+    "difficulty": "Beginner",
+    "rating": 3.4,
+    "students": 4873
+  },
+  {
+    "id": 37,
+    "name": "Big Data with SQL",
+    "subject": "Data Science",
+    "difficulty": "Beginner",
+    "rating": 4.8,
+    "students": 6968
+  },
+  {
+    "id": 38,
+    "name": "TensorFlow Analytics",
+    "subject": "Data Science",
+    "difficulty": "Beginner",
+    "rating": 4.4,
+    "students": 6258
+  },
+  {
+    "id": 39,
+    "name": "Big Data with Python",
+    "subject": "Data Science",
+    "difficulty": "Advanced",
+    "rating": 4.1,
+    "students": 1665
+  },
+  {
+    "id": 40,
+    "name": "Hadoop Analytics",
+    "subject": "Data Science",
+    "difficulty": "Beginner",
+    "rating": 4.8,
+    "students": 2064
+  },
+  {
+    "id": 41,
+    "name": "Big Data with R",
+    "subject": "Data Science",
+    "difficulty": "Intermediate",
+    "rating": 3.4,
+    "students": 2086
+  },
+  {
+    "id": 42,
+    "name": "Practical Hadoop Applications",
+    "subject": "Data Science",
+    "difficulty": "Advanced",
+    "rating": 4.6,
+    "students": 2062
+  },
+  {
+    "id": 43,
+    "name": "Excel Visualization",
+    "subject": "Data Science",
+    "difficulty": "Beginner",
+    "rating": 3.9,
+    "students": 3388
+  },
+  {
+    "id": 44,
+    "name": "Big Data with Excel",
+    "subject": "Data Science",
+    "difficulty": "Intermediate",
+    "rating": 4.6,
+    "students": 2412
+  },
+  {
+    "id": 45,
+    "name": "SQL Visualization",
+    "subject": "Data Science",
+    "difficulty": "Beginner",
+    "rating": 4.6,
+    "students": 5572
+  },
+  {
+    "id": 46,
+    "name": "Excel Analytics",
+    "subject": "Data Science",
+    "difficulty": "Advanced",
+    "rating": 3.1,
+    "students": 1970
+  },
+  {
+    "id": 47,
+    "name": "Power BI Visualization",
+    "subject": "Data Science",
+    "difficulty": "Beginner",
+    "rating": 5.0,
+    "students": 4168
+  },
+  {
+    "id": 48,
+    "name": "Big Data with R",
+    "subject": "Data Science",
+    "difficulty": "Intermediate",
+    "rating": 4.7,
+    "students": 1879
+  },
+  {
+    "id": 49,
+    "name": "SQL Visualization",
+    "subject": "Data Science",
+    "difficulty": "Beginner",
+    "rating": 4.2,
+    "students": 3321
+  },
+  {
+    "id": 50,
+    "name": "Practical Python Applications",
+    "subject": "Data Science",
+    "difficulty": "Advanced",
+    "rating": 4.5,
+    "students": 296
+  },
+  {
+    "id": 51,
+    "name": "TensorFlow in Data Engineering",
+    "subject": "Data Science",
+    "difficulty": "Beginner",
+    "rating": 4.3,
+    "students": 5683
+  },
+  {
+    "id": 52,
+    "name": "Hadoop for Data Science",
+    "subject": "Data Science",
+    "difficulty": "Intermediate",
+    "rating": 4.3,
+    "students": 2085
+  },
+  {
+    "id": 53,
+    "name": "Spark Visualization",
+    "subject": "Data Science",
+    "difficulty": "Beginner",
+    "rating": 4.8,
+    "students": 1984
+  },
+  {
+    "id": 54,
+    "name": "SQL in Data Engineering",
+    "subject": "Data Science",
+    "difficulty": "Beginner",
+    "rating": 4.2,
+    "students": 5051
+  },
+  {
+    "id": 55,
+    "name": "TensorFlow in Data Engineering",
+    "subject": "Data Science",
+    "difficulty": "Beginner",
+    "rating": 3.5,
+    "students": 7501
+  },
+  {
+    "id": 56,
+    "name": "Python for Machine Learning",
+    "subject": "AI/ML",
+    "difficulty": "Beginner",
+    "rating": 4.1,
+    "students": 5011
+  },
+  {
+    "id": 57,
+    "name": "AI with TensorFlow",
+    "subject": "AI/ML",
+    "difficulty": "Advanced",
+    "rating": 4.0,
+    "students": 1516
+  },
+  {
+    "id": 58,
+    "name": "Deep Learning with Keras",
+    "subject": "AI/ML",
+    "difficulty": "Beginner",
+    "rating": 3.4,
+    "students": 6525
+  },
+  {
+    "id": 59,
+    "name": "Advanced TensorFlow Techniques in ML",
+    "subject": "AI/ML",
+    "difficulty": "Advanced",
+    "rating": 3.8,
+    "students": 1826
+  },
+  {
+    "id": 60,
+    "name": "Python Neural Networks",
+    "subject": "AI/ML",
+    "difficulty": "Beginner",
+    "rating": 3.9,
+    "students": 6578
+  },
+  {
+    "id": 61,
+    "name": "Deep Learning with TensorFlow",
+    "subject": "AI/ML",
+    "difficulty": "Intermediate",
+    "rating": 4.3,
+    "students": 780
+  },
+  {
+    "id": 62,
+    "name": "AI with NLP",
+    "subject": "AI/ML",
+    "difficulty": "Intermediate",
+    "rating": 3.8,
+    "students": 3860
+  },
+  {
+    "id": 63,
+    "name": "Deep Learning with Python",
+    "subject": "AI/ML",
+    "difficulty": "Advanced",
+    "rating": 3.0,
+    "students": 1254
+  },
+  {
+    "id": 64,
+    "name": "Deep Learning with NLP",
+    "subject": "AI/ML",
+    "difficulty": "Beginner",
+    "rating": 3.9,
+    "students": 8296
+  },
+  {
+    "id": 65,
+    "name": "AI with Neural Networks",
+    "subject": "AI/ML",
+    "difficulty": "Beginner",
+    "rating": 4.4,
+    "students": 4848
+  },
+  {
+    "id": 66,
+    "name": "PyTorch for Machine Learning",
+    "subject": "AI/ML",
+    "difficulty": "Intermediate",
+    "rating": 4.8,
+    "students": 2663
+  },
+  {
+    "id": 67,
+    "name": "Advanced Neural Networks Techniques in ML",
+    "subject": "AI/ML",
+    "difficulty": "Advanced",
+    "rating": 4.1,
+    "students": 1257
+  },
+  {
+    "id": 68,
+    "name": "Advanced Neural Networks Techniques in ML",
+    "subject": "AI/ML",
+    "difficulty": "Intermediate",
+    "rating": 4.9,
+    "students": 3171
+  },
+  {
+    "id": 69,
+    "name": "Advanced TensorFlow Techniques in ML",
+    "subject": "AI/ML",
+    "difficulty": "Beginner",
+    "rating": 3.9,
+    "students": 6105
+  },
+  {
+    "id": 70,
+    "name": "Python Neural Networks",
+    "subject": "AI/ML",
+    "difficulty": "Intermediate",
+    "rating": 3.2,
+    "students": 3182
+  },
+  {
+    "id": 71,
+    "name": "Keras for Machine Learning",
+    "subject": "AI/ML",
+    "difficulty": "Intermediate",
+    "rating": 4.4,
+    "students": 4102
+  },
+  {
+    "id": 72,
+    "name": "Practical Neural Networks in AI",
+    "subject": "AI/ML",
+    "difficulty": "Beginner",
+    "rating": 4.1,
+    "students": 7241
+  },
+  {
+    "id": 73,
+    "name": "AI with TensorFlow",
+    "subject": "AI/ML",
+    "difficulty": "Intermediate",
+    "rating": 4.3,
+    "students": 776
+  },
+  {
+    "id": 74,
+    "name": "Deep Learning with Computer Vision",
+    "subject": "AI/ML",
+    "difficulty": "Advanced",
+    "rating": 4.8,
+    "students": 444
+  },
+  {
+    "id": 75,
+    "name": "PyTorch Neural Networks",
+    "subject": "AI/ML",
+    "difficulty": "Advanced",
+    "rating": 4.6,
+    "students": 1060
+  },
+  {
+    "id": 76,
+    "name": "Responsive Vue Design",
+    "subject": "Web Development",
+    "difficulty": "Beginner",
+    "rating": 4.3,
+    "students": 6844
+  },
+  {
+    "id": 77,
+    "name": "Django Frontend Mastery",
+    "subject": "Web Development",
+    "difficulty": "Advanced",
+    "rating": 4.0,
+    "students": 1963
+  },
+  {
+    "id": 78,
+    "name": "Full-Stack Node.js",
+    "subject": "Web Development",
+    "difficulty": "Beginner",
+    "rating": 4.1,
+    "students": 8156
+  },
+  {
+    "id": 79,
+    "name": "Responsive HTML/CSS Design",
+    "subject": "Web Development",
+    "difficulty": "Beginner",
+    "rating": 4.6,
+    "students": 5948
+  },
+  {
+    "id": 80,
+    "name": "Modern HTML/CSS Frameworks",
+    "subject": "Web Development",
+    "difficulty": "Advanced",
+    "rating": 3.8,
+    "students": 2264
+  },
+  {
+    "id": 81,
+    "name": "Full-Stack HTML/CSS",
+    "subject": "Web Development",
+    "difficulty": "Intermediate",
+    "rating": 4.0,
+    "students": 1167
+  },
+  {
+    "id": 82,
+    "name": "Angular Frontend Mastery",
+    "subject": "Web Development",
+    "difficulty": "Beginner",
+    "rating": 4.6,
+    "students": 4929
+  },
+  {
+    "id": 83,
+    "name": "Flask Backend Development",
+    "subject": "Web Development",
+    "difficulty": "Beginner",
+    "rating": 5.0,
+    "students": 4326
+  },
+  {
+    "id": 84,
+    "name": "Vue Backend Development",
+    "subject": "Web Development",
+    "difficulty": "Advanced",
+    "rating": 3.9,
+    "students": 245
+  },
+  {
+    "id": 85,
+    "name": "Modern Vue Frameworks",
+    "subject": "Web Development",
+    "difficulty": "Intermediate",
+    "rating": 3.9,
+    "students": 2379
+  },
+  {
+    "id": 86,
+    "name": "Modern HTML/CSS Frameworks",
+    "subject": "Web Development",
+    "difficulty": "Advanced",
+    "rating": 3.9,
+    "students": 1631
+  },
+  {
+    "id": 87,
+    "name": "Vue Frontend Mastery",
+    "subject": "Web Development",
+    "difficulty": "Beginner",
+    "rating": 4.0,
+    "students": 7049
+  },
+  {
+    "id": 88,
+    "name": "Responsive JavaScript Design",
+    "subject": "Web Development",
+    "difficulty": "Advanced",
+    "rating": 3.6,
+    "students": 1829
+  },
+  {
+    "id": 89,
+    "name": "Responsive Node.js Design",
+    "subject": "Web Development",
+    "difficulty": "Advanced",
+    "rating": 4.8,
+    "students": 1718
+  },
+  {
+    "id": 90,
+    "name": "React for Web Development",
+    "subject": "Web Development",
+    "difficulty": "Beginner",
+    "rating": 3.3,
+    "students": 2588
+  },
+  {
+    "id": 91,
+    "name": "React for Web Development",
+    "subject": "Web Development",
+    "difficulty": "Beginner",
+    "rating": 4.0,
+    "students": 1842
+  },
+  {
+    "id": 92,
+    "name": "Django Web Applications",
+    "subject": "Web Development",
+    "difficulty": "Intermediate",
+    "rating": 3.9,
+    "students": 953
+  },
+  {
+    "id": 93,
+    "name": "Responsive JavaScript Design",
+    "subject": "Web Development",
+    "difficulty": "Advanced",
+    "rating": 3.9,
+    "students": 285
+  },
+  {
+    "id": 94,
+    "name": "Responsive HTML/CSS Design",
+    "subject": "Web Development",
+    "difficulty": "Intermediate",
+    "rating": 3.2,
+    "students": 1782
+  },
+  {
+    "id": 95,
+    "name": "Responsive Django Design",
+    "subject": "Web Development",
+    "difficulty": "Intermediate",
+    "rating": 4.5,
+    "students": 3916
+  },
+  {
+    "id": 96,
+    "name": "JavaScript Backend Development",
+    "subject": "Web Development",
+    "difficulty": "Beginner",
+    "rating": 4.8,
+    "students": 7511
+  },
+  {
+    "id": 97,
+    "name": "Modern Node.js Frameworks",
+    "subject": "Web Development",
+    "difficulty": "Beginner",
+    "rating": 4.6,
+    "students": 6587
+  },
+  {
+    "id": 98,
+    "name": "Full-Stack Node.js",
+    "subject": "Web Development",
+    "difficulty": "Intermediate",
+    "rating": 4.7,
+    "students": 2928
+  },
+  {
+    "id": 99,
+    "name": "Full-Stack Angular",
+    "subject": "Web Development",
+    "difficulty": "Beginner",
+    "rating": 4.5,
+    "students": 8831
+  },
+  {
+    "id": 100,
+    "name": "React Frontend Mastery",
+    "subject": "Web Development",
+    "difficulty": "Advanced",
+    "rating": 5.0,
+    "students": 1164
+  },
+  {
+    "id": 101,
+    "name": "Leadership for Business",
+    "subject": "Business",
+    "difficulty": "Beginner",
+    "rating": 4.1,
+    "students": 5883
+  },
+  {
+    "id": 102,
+    "name": "Entrepreneurship Management",
+    "subject": "Business",
+    "difficulty": "Advanced",
+    "rating": 4.9,
+    "students": 2249
+  },
+  {
+    "id": 103,
+    "name": "Leadership for Business",
+    "subject": "Business",
+    "difficulty": "Intermediate",
+    "rating": 3.8,
+    "students": 2683
+  },
+  {
+    "id": 104,
+    "name": "Entrepreneurial Management",
+    "subject": "Business",
+    "difficulty": "Advanced",
+    "rating": 4.1,
+    "students": 1963
+  },
+  {
+    "id": 105,
+    "name": "Analytics Business Analysis",
+    "subject": "Business",
+    "difficulty": "Advanced",
+    "rating": 4.6,
+    "students": 353
+  },
+  {
+    "id": 106,
+    "name": "Management for Business",
+    "subject": "Business",
+    "difficulty": "Intermediate",
+    "rating": 3.5,
+    "students": 499
+  },
+  {
+    "id": 107,
+    "name": "Strategic Leadership Planning",
+    "subject": "Business",
+    "difficulty": "Intermediate",
+    "rating": 3.9,
+    "students": 3508
+  },
+  {
+    "id": 108,
+    "name": "Analytics Business Analysis",
+    "subject": "Business",
+    "difficulty": "Intermediate",
+    "rating": 5.0,
+    "students": 4710
+  },
+  {
+    "id": 109,
+    "name": "Entrepreneurial Analytics",
+    "subject": "Business",
+    "difficulty": "Beginner",
+    "rating": 4.5,
+    "students": 2558
+  },
+  {
+    "id": 110,
+    "name": "Management for Business",
+    "subject": "Business",
+    "difficulty": "Beginner",
+    "rating": 3.9,
+    "students": 5068
+  },
+  {
+    "id": 111,
+    "name": "Leadership Business Analysis",
+    "subject": "Business",
+    "difficulty": "Advanced",
+    "rating": 3.9,
+    "students": 878
+  },
+  {
+    "id": 112,
+    "name": "Leadership for Business",
+    "subject": "Business",
+    "difficulty": "Intermediate",
+    "rating": 4.0,
+    "students": 3146
+  },
+  {
+    "id": 113,
+    "name": "Entrepreneurship for Business",
+    "subject": "Business",
+    "difficulty": "Advanced",
+    "rating": 4.6,
+    "students": 1255
+  },
+  {
+    "id": 114,
+    "name": "Business Entrepreneurship Strategies",
+    "subject": "Business",
+    "difficulty": "Intermediate",
+    "rating": 4.0,
+    "students": 4098
+  },
+  {
+    "id": 115,
+    "name": "Entrepreneurial Management",
+    "subject": "Business",
+    "difficulty": "Beginner",
+    "rating": 3.0,
+    "students": 5080
+  },
+  {
+    "id": 116,
+    "name": "Graphic Design Principles",
+    "subject": "Design",
+    "difficulty": "Advanced",
+    "rating": 4.5,
+    "students": 1578
+  },
+  {
+    "id": 117,
+    "name": "Digital Interior Design",
+    "subject": "Design",
+    "difficulty": "Advanced",
+    "rating": 4.7,
+    "students": 1659
+  },
+  {
+    "id": 118,
+    "name": "Modern Web Techniques",
+    "subject": "Design",
+    "difficulty": "Intermediate",
+    "rating": 4.2,
+    "students": 3159
+  },
+  {
+    "id": 119,
+    "name": "Modern Product Techniques",
+    "subject": "Design",
+    "difficulty": "Beginner",
+    "rating": 4.2,
+    "students": 5096
+  },
+  {
+    "id": 120,
+    "name": "Modern Product Techniques",
+    "subject": "Design",
+    "difficulty": "Advanced",
+    "rating": 3.8,
+    "students": 506
+  },
+  {
+    "id": 121,
+    "name": "Industrial Design Principles",
+    "subject": "Design",
+    "difficulty": "Intermediate",
+    "rating": 3.8,
+    "students": 1200
+  },
+  {
+    "id": 122,
+    "name": "Modern Web Techniques",
+    "subject": "Design",
+    "difficulty": "Intermediate",
+    "rating": 4.1,
+    "students": 4119
+  },
+  {
+    "id": 123,
+    "name": "Product for Designers",
+    "subject": "Design",
+    "difficulty": "Intermediate",
+    "rating": 3.9,
+    "students": 4119
+  },
+  {
+    "id": 124,
+    "name": "UI/UX with Interior",
+    "subject": "Design",
+    "difficulty": "Advanced",
+    "rating": 4.1,
+    "students": 1537
+  },
+  {
+    "id": 125,
+    "name": "Modern Interior Techniques",
+    "subject": "Design",
+    "difficulty": "Intermediate",
+    "rating": 4.0,
+    "students": 1963
+  },
+  {
+    "id": 126,
+    "name": "Digital UI/UX Design",
+    "subject": "Design",
+    "difficulty": "Beginner",
+    "rating": 3.9,
+    "students": 4958
+  },
+  {
+    "id": 127,
+    "name": "Advanced Fashion Design",
+    "subject": "Design",
+    "difficulty": "Beginner",
+    "rating": 3.2,
+    "students": 3359
+  },
+  {
+    "id": 128,
+    "name": "Creative Interior",
+    "subject": "Design",
+    "difficulty": "Intermediate",
+    "rating": 4.9,
+    "students": 1895
+  },
+  {
+    "id": 129,
+    "name": "UI/UX for Designers",
+    "subject": "Design",
+    "difficulty": "Intermediate",
+    "rating": 4.6,
+    "students": 2526
+  },
+  {
+    "id": 130,
+    "name": "Creative UI/UX",
+    "subject": "Design",
+    "difficulty": "Intermediate",
+    "rating": 3.5,
+    "students": 3653
+  },
+  {
+    "id": 131,
+    "name": "Digital SEO Techniques",
+    "subject": "Marketing",
+    "difficulty": "Intermediate",
+    "rating": 4.8,
+    "students": 3922
+  },
+  {
+    "id": 132,
+    "name": "Email SEO Techniques",
+    "subject": "Marketing",
+    "difficulty": "Intermediate",
+    "rating": 4.2,
+    "students": 3773
+  },
+  {
+    "id": 133,
+    "name": "Content Growth Strategy",
+    "subject": "Marketing",
+    "difficulty": "Beginner",
+    "rating": 3.9,
+    "students": 8331
+  },
+  {
+    "id": 134,
+    "name": "Digital Social Media Marketing",
+    "subject": "Marketing",
+    "difficulty": "Beginner",
+    "rating": 4.8,
+    "students": 4877
+  },
+  {
+    "id": 135,
+    "name": "Growth Marketing Analytics",
+    "subject": "Marketing",
+    "difficulty": "Intermediate",
+    "rating": 4.1,
+    "students": 1510
+  },
+  {
+    "id": 136,
+    "name": "Digital Email Marketing",
+    "subject": "Marketing",
+    "difficulty": "Advanced",
+    "rating": 3.6,
+    "students": 990
+  },
+  {
+    "id": 137,
+    "name": "Digital Advertising",
+    "subject": "Marketing",
+    "difficulty": "Intermediate",
+    "rating": 3.2,
+    "students": 1417
+  },
+  {
+    "id": 138,
+    "name": "Digital Marketing Analytics",
+    "subject": "Marketing",
+    "difficulty": "Advanced",
+    "rating": 4.9,
+    "students": 685
+  },
+  {
+    "id": 139,
+    "name": "Digital Growth Marketing",
+    "subject": "Marketing",
+    "difficulty": "Intermediate",
+    "rating": 3.4,
+    "students": 2661
+  },
+  {
+    "id": 140,
+    "name": "Email Marketing Analytics",
+    "subject": "Marketing",
+    "difficulty": "Advanced",
+    "rating": 4.0,
+    "students": 533
+  },
+  {
+    "id": 141,
+    "name": "Applied Probability Mathematics",
+    "subject": "Mathematics",
+    "difficulty": "Beginner",
+    "rating": 4.3,
+    "students": 4714
+  },
+  {
+    "id": 142,
+    "name": "Applied Number Theory Mathematics",
+    "subject": "Mathematics",
+    "difficulty": "Advanced",
+    "rating": 3.1,
+    "students": 148
+  },
+  {
+    "id": 143,
+    "name": "Number Theory Calculus",
+    "subject": "Mathematics",
+    "difficulty": "Intermediate",
+    "rating": 5.0,
+    "students": 726
+  },
+  {
+    "id": 144,
+    "name": "Differential Equations Calculus",
+    "subject": "Mathematics",
+    "difficulty": "Advanced",
+    "rating": 4.5,
+    "students": 2658
+  },
+  {
+    "id": 145,
+    "name": "Linear Algebra with Number Theory",
+    "subject": "Mathematics",
+    "difficulty": "Beginner",
+    "rating": 3.8,
+    "students": 5800
+  },
+  {
+    "id": 146,
+    "name": "Mathematical Statistics Modeling",
+    "subject": "Mathematics",
+    "difficulty": "Intermediate",
+    "rating": 3.9,
+    "students": 3243
+  },
+  {
+    "id": 147,
+    "name": "Applied Calculus Mathematics",
+    "subject": "Mathematics",
+    "difficulty": "Intermediate",
+    "rating": 3.6,
+    "students": 2847
+  },
+  {
+    "id": 148,
+    "name": "Discrete Differential Equations",
+    "subject": "Mathematics",
+    "difficulty": "Beginner",
+    "rating": 4.8,
+    "students": 4671
+  },
+  {
+    "id": 149,
+    "name": "Applied Probability Mathematics",
+    "subject": "Mathematics",
+    "difficulty": "Beginner",
+    "rating": 4.4,
+    "students": 3623
+  },
+  {
+    "id": 150,
+    "name": "Discrete Number Theory",
+    "subject": "Mathematics",
+    "difficulty": "Intermediate",
+    "rating": 3.2,
+    "students": 1752
+  },
+  {
+    "id": 151,
+    "name": "Experimental Environmental Techniques",
+    "subject": "Science",
+    "difficulty": "Advanced",
+    "rating": 3.6,
+    "students": 1289
+  },
+  {
+    "id": 152,
+    "name": "Experimental Astronomy Techniques",
+    "subject": "Science",
+    "difficulty": "Advanced",
+    "rating": 4.9,
+    "students": 1808
+  },
+  {
+    "id": 153,
+    "name": "Environmental Physics",
+    "subject": "Science",
+    "difficulty": "Intermediate",
+    "rating": 4.7,
+    "students": 1550
+  },
+  {
+    "id": 154,
+    "name": "Advanced Chemistry Chemistry",
+    "subject": "Science",
+    "difficulty": "Intermediate",
+    "rating": 4.9,
+    "students": 4576
+  },
+  {
+    "id": 155,
+    "name": "Experimental Geology Techniques",
+    "subject": "Science",
+    "difficulty": "Advanced",
+    "rating": 4.0,
+    "students": 445
+  },
+  {
+    "id": 156,
+    "name": "Geology Physics",
+    "subject": "Science",
+    "difficulty": "Intermediate",
+    "rating": 4.8,
+    "students": 3796
+  },
+  {
+    "id": 157,
+    "name": "Biological Astronomy",
+    "subject": "Science",
+    "difficulty": "Intermediate",
+    "rating": 3.1,
+    "students": 2578
+  },
+  {
+    "id": 158,
+    "name": "Advanced Biology Chemistry",
+    "subject": "Science",
+    "difficulty": "Advanced",
+    "rating": 4.0,
+    "students": 967
+  },
+  {
+    "id": 159,
+    "name": "Environmental Physics",
+    "subject": "Science",
+    "difficulty": "Intermediate",
+    "rating": 4.3,
+    "students": 694
+  },
+  {
+    "id": 160,
+    "name": "Scientific Geology Methods",
+    "subject": "Science",
+    "difficulty": "Advanced",
+    "rating": 3.9,
+    "students": 1219
+  },
+  {
+    "id": 161,
+    "name": "Chinese Grammar Mastery",
+    "subject": "Languages",
+    "difficulty": "Beginner",
+    "rating": 4.2,
+    "students": 6844
+  },
+  {
+    "id": 162,
+    "name": "Chinese for Beginners",
+    "subject": "Languages",
+    "difficulty": "Beginner",
+    "rating": 3.5,
+    "students": 1253
+  },
+  {
+    "id": 163,
+    "name": "Cultural Chinese Immersion",
+    "subject": "Languages",
+    "difficulty": "Beginner",
+    "rating": 4.8,
+    "students": 5699
+  },
+  {
+    "id": 164,
+    "name": "Intermediate Chinese",
+    "subject": "Languages",
+    "difficulty": "Advanced",
+    "rating": 4.2,
+    "students": 2057
+  },
+  {
+    "id": 165,
+    "name": "Spanish Grammar Mastery",
+    "subject": "Languages",
+    "difficulty": "Advanced",
+    "rating": 4.9,
+    "students": 2141
+  },
+  {
+    "id": 166,
+    "name": "Intermediate Spanish",
+    "subject": "Languages",
+    "difficulty": "Advanced",
+    "rating": 4.3,
+    "students": 1784
+  },
+  {
+    "id": 167,
+    "name": "Cultural Chinese Immersion",
+    "subject": "Languages",
+    "difficulty": "Beginner",
+    "rating": 4.5,
+    "students": 7605
+  },
+  {
+    "id": 168,
+    "name": "Japanese Grammar Mastery",
+    "subject": "Languages",
+    "difficulty": "Advanced",
+    "rating": 4.1,
+    "students": 323
+  },
+  {
+    "id": 169,
+    "name": "English Grammar Mastery",
+    "subject": "Languages",
+    "difficulty": "Advanced",
+    "rating": 4.3,
+    "students": 757
+  },
+  {
+    "id": 170,
+    "name": "Business Japanese",
+    "subject": "Languages",
+    "difficulty": "Beginner",
+    "rating": 4.7,
+    "students": 7322
+  },
+  {
+    "id": 171,
+    "name": "Voice Instrument Mastery",
+    "subject": "Music",
+    "difficulty": "Intermediate",
+    "rating": 4.0,
+    "students": 3636
+  },
+  {
+    "id": 172,
+    "name": "Digital Music Production Production",
+    "subject": "Music",
+    "difficulty": "Beginner",
+    "rating": 4.4,
+    "students": 5050
+  },
+  {
+    "id": 173,
+    "name": "Jazz Piano",
+    "subject": "Music",
+    "difficulty": "Advanced",
+    "rating": 4.4,
+    "students": 496
+  },
+  {
+    "id": 174,
+    "name": "Digital Music Theory Production",
+    "subject": "Music",
+    "difficulty": "Beginner",
+    "rating": 3.2,
+    "students": 4585
+  },
+  {
+    "id": 175,
+    "name": "Violin Theory",
+    "subject": "Music",
+    "difficulty": "Advanced",
+    "rating": 3.3,
+    "students": 1610
+  },
+  {
+    "id": 176,
+    "name": "Digital Piano Production",
+    "subject": "Music",
+    "difficulty": "Beginner",
+    "rating": 3.9,
+    "students": 2511
+  },
+  {
+    "id": 177,
+    "name": "Digital Violin Production",
+    "subject": "Music",
+    "difficulty": "Beginner",
+    "rating": 4.3,
+    "students": 4877
+  },
+  {
+    "id": 178,
+    "name": "Violin Performance",
+    "subject": "Music",
+    "difficulty": "Beginner",
+    "rating": 4.1,
+    "students": 3914
+  },
+  {
+    "id": 179,
+    "name": "Violin Performance",
+    "subject": "Music",
+    "difficulty": "Advanced",
+    "rating": 3.9,
+    "students": 703
+  },
+  {
+    "id": 180,
+    "name": "Jazz Piano",
+    "subject": "Music",
+    "difficulty": "Intermediate",
+    "rating": 4.9,
+    "students": 2253
+  },
+  {
+    "id": 181,
+    "name": "Street Photography",
+    "subject": "Photography",
+    "difficulty": "Intermediate",
+    "rating": 3.8,
+    "students": 2453
+  },
+  {
+    "id": 182,
+    "name": "Portrait Lighting Mastery",
+    "subject": "Photography",
+    "difficulty": "Intermediate",
+    "rating": 4.6,
+    "students": 2107
+  },
+  {
+    "id": 183,
+    "name": "Digital Portrait Techniques",
+    "subject": "Photography",
+    "difficulty": "Intermediate",
+    "rating": 3.8,
+    "students": 3404
+  },
+  {
+    "id": 184,
+    "name": "Wildlife Lighting Mastery",
+    "subject": "Photography",
+    "difficulty": "Intermediate",
+    "rating": 4.7,
+    "students": 1789
+  },
+  {
+    "id": 185,
+    "name": "Product Lighting Mastery",
+    "subject": "Photography",
+    "difficulty": "Advanced",
+    "rating": 4.9,
+    "students": 2318
+  },
+  {
+    "id": 186,
+    "name": "Portrait Digital",
+    "subject": "Photography",
+    "difficulty": "Beginner",
+    "rating": 4.7,
+    "students": 8547
+  },
+  {
+    "id": 187,
+    "name": "Commercial Product Photography",
+    "subject": "Photography",
+    "difficulty": "Beginner",
+    "rating": 3.9,
+    "students": 2633
+  },
+  {
+    "id": 188,
+    "name": "Commercial Street Photography",
+    "subject": "Photography",
+    "difficulty": "Intermediate",
+    "rating": 4.1,
+    "students": 2610
+  },
+  {
+    "id": 189,
+    "name": "Digital Product Techniques",
+    "subject": "Photography",
+    "difficulty": "Beginner",
+    "rating": 4.4,
+    "students": 4058
+  },
+  {
+    "id": 190,
+    "name": "Digital Landscape Techniques",
+    "subject": "Photography",
+    "difficulty": "Advanced",
+    "rating": 4.8,
+    "students": 2797
+  }
+]
